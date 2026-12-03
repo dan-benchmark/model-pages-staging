@@ -80,3 +80,5 @@ footer h4{color:#fff;font-family:mazda-type,Arial,sans-serif;letter-spacing:.08e
 .vs h3{font-family:mazda-type,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-weight:400;margin-top:0}
 .vs ul{padding-left:18px;margin:0}.vs li{margin-bottom:8px}
 @media (max-width:900px){.grid2,.grid3,.vs,footer .cols{grid-template-columns:1fr}.vs > div + div{border-left:0;border-top:1px solid var(--line)}.hdr-cta .btn.light{display:none}nav.tabs .wrap{justify-content:flex-start}}
+.topbar a{white-space:nowrap}.brand{white-space:nowrap}
+@media (max-width:900px){.topbar .wrap{justify-content:center;gap:16px}.topbar a:last-child{display:none}.brand{font-size:16px;letter-spacing:.08em}.hdr-cta .btn{padding:11px 14px}}
